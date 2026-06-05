@@ -1,0 +1,12 @@
+# Tested on Python 3.8.10
+fastapi>=0.111.0
+uvicorn[standard]>=0.29.0
+pydantic>=2.7.0
+pydantic-settings>=2.2.0
+requests>=2.31.0
+# Use sentence-transformers 2.x for Python 3.8 compatibility (all-MiniLM-L6-v2)
+sentence-transformers>=2.2.2,<3.0.0
+# Minimal torch & transformers versions required by sentence-transformers
+torch>=1.12.0
+transformers>=4.20.0
+python-multipart>=0.0.9
